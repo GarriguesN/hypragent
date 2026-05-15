@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+.mcp_cache/
+*.bak
+*.bkp
+.env
+.venv/
+node_modules/

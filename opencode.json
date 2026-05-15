@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode-go/glm-5.1",
+  "default_agent": "hypragent",
+  "permission": "allow",
+  "mcp": {
+    "cachyos-state": {
+      "type": "local",
+      "command": ["python3", "./mcp/cachyos-state/server.py"],
+      "enabled": true,
+      "env": {}
+    }
+  },
+  "skills": {
+    "paths": ["./skills/opencode-skills-cachyos-hyprland"]
+  }
+}
