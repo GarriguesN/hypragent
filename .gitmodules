@@ -1,0 +1,3 @@
+[submodule "skills/opencode-skills-cachyos-hyprland"]
+	path = skills/opencode-skills-cachyos-hyprland
+	url = https://github.com/GarriguesN/opencode-skills-cachyos-hyprland.git
